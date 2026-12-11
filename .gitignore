@@ -1,0 +1,6 @@
+.build/
+.swift-cache/
+dist/*
+!dist/Aetheria-X.mp4
+!dist/Aetheria-X-Cover.jpg
+.DS_Store
